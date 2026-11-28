@@ -1,17 +1,18 @@
-import java .util.*;
+import java.util.*;
 class NumArray {
-    ArrayList<Integer>ans;
+    ArrayList<Integer>arr;
     public NumArray(int[] nums) {
-        ans=new ArrayList<>();
-        for(int num:nums){
-            ans.add(num);
-        }
+       arr=new ArrayList<>();
+       for(int num:nums){
+        arr.add(num);
+       }
+
     }
     
     public int sumRange(int l, int r) {
         int sum=0;
         while(l<=r){
-            sum+=ans.get(l);
+            sum+=arr.get(l);
             l++;
         }
         return sum;
