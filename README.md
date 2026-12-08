@@ -73,6 +73,7 @@ Leetcode
 | [1043-partition-array-for-maximum-sum](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1590-make-sum-divisible-by-p](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1590-make-sum-divisible-by-p) |
@@ -130,6 +131,7 @@ Leetcode
 | [0931-minimum-falling-path-sum](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1043-partition-array-for-maximum-sum](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1048-longest-string-chain) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Stack
 |  |
@@ -341,6 +343,7 @@ Leetcode
 | [0240-search-a-2d-matrix-ii](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SIDAKGROVER/leetcode-solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Trie
 |  |
 | ------- |
