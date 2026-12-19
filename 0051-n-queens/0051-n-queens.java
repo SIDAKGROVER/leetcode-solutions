@@ -4,14 +4,15 @@ class Solution {
     public List<List<String>> solveNQueens(int n) {
         ans=new ArrayList<>();
         board=new char[n][n];
-        for(int i=0;i<n;i++){
-            Arrays.fill(board[i],'.');
+        for(char[] row:board){
+            Arrays.fill(row,'.');
         }
-        func(0,n);
+        func(n,0);
         return ans;
+
     }
 
-    public void func(int row,int n){
+    void func(int n,int row){
         if(row==n){
             List<String>curr=new ArrayList<>();
             for(int i=0;i<n;i++){
@@ -19,30 +20,28 @@ class Solution {
             }
             ans.add(curr);
             return ;
+
         }
-        for(int j=0;j<n;j++){
-            if(isSafe(row,j,n)){
-                board[row][j]='Q';
-                func(row+1,n);
-                board[row][j]='.';
-            }   
+        for(int i=0;i<n;i++){
+            if(isSafe(row,i,n)){
+                board[row][i]='Q';
+                func(n,row+1);
+                board[row][i]='.';
+            }
         }
+        
     }
-    public boolean isSafe(int row,int col,int n){
-        //hori
+
+    boolean isSafe(int row,int col,int n){
         for(int i=0;i<n;i++){
             if(board[row][i]=='Q')return false;
         }
-        //vertical
         for(int i=0;i<n;i++){
             if(board[i][col]=='Q')return false;
         }
-
-        //left diagonal
         for(int i=row,j=col;i>=0 && j>=0;i--,j--){
             if(board[i][j]=='Q')return false;
         }
-        //right diagonal
         for(int i=row,j=col;i>=0 && j<n;i--,j++){
             if(board[i][j]=='Q')return false;
         }
